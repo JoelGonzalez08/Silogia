@@ -10,11 +10,11 @@
 [![OpenAI](https://img.shields.io/badge/OpenAI-Structured_Outputs-412991?logo=openai)](https://openai.com/)
 [![Playwright](https://img.shields.io/badge/Playwright-E2E-2EAD33?logo=playwright)](https://playwright.dev/)
 
-[Características](#características-principales) •
+[Características](#características) •
 [Arquitectura](#arquitectura) •
 [Inicio Rápido](#puesta-en-marcha-rápida) •
 [Documentación](#documentación) •
-[Autores](#autores-e-investigadores) •
+[Autores](#autores) •
 [Citación](#cómo-citar)
 
 </div>
