@@ -1,0 +1,22 @@
+# Local development override:
+# Run with: docker compose -f docker-compose.yml -f docker-compose.dev.yml up --build
+services:
+  postgres:
+    ports:
+      - "5432:5432"
+
+  api:
+    ports:
+      - "8000:8000"
+    environment:
+      DOCS_ENABLED: "true"
+      COOKIE_SECURE: "false"
+      UVICORN_WORKERS: "1"
+
+  web:
+    ports:
+      - "9002:3000"
+
+  caddy:
+    profiles:
+      - production-only
